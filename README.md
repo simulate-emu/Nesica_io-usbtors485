@@ -75,5 +75,3 @@ The RFID reader's LED power cable (P3) can be connected to the +5V power output 
 
 Once all connections are complete, simply launch the provided EXE file to start monitoring the RFID card reader.
 
-<img width="606" height="527" alt="333" src="https://github.com/user-attachments/assets/19b451a-4582-44f3-af61-46f51d66143b" />
-
