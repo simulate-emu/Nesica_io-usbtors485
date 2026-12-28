@@ -20,12 +20,23 @@ Taito RFID K92X0249A 上的P3 為+5v
 | P3 黑 | 5 - +5V |
 
 
+
+
 Rfid 的燈光線  P3 可接到RS485上的+5V 供電
+
 <img width="1536" height="2048" alt="03" src="https://github.com/user-attachments/assets/d86eb310-02cc-41fa-82f5-97576bf585c9" />
+
+
+
+目前僅支援新版的Amusement ic 或 AIMO 卡片
+
 <img width="1536" height="2048" alt="04" src="https://github.com/user-attachments/assets/01d9315d-e5ef-4dd5-8a75-585b1c0502d7" />
 
 
+
+
 一切準備完畢後   開啟提供的檔案EXE 即可監聽程式
+
 <img width="606" height="527" alt="333" src="https://github.com/user-attachments/assets/b79b451a-4582-44f3-af61-46f51d66143b" />
 
 
@@ -68,6 +79,12 @@ Cut the Mini USB cable and connect the wires to the USB-to-RS485 adapter as show
 The RFID reader's LED power cable (P3) can be connected to the +5V power output on the USB-to-RS485 adapter.
 
 <img width="1536" height="2048" alt="03" src="https://github.com/user-attachments/assets/d86eb310-02cc-41fa-82f5-97576bf585c9" />
+
+
+
+
+
+Currently, only newer Amusement IC or Aime cards are supported.
 
 <img width="1536" height="2048" alt="04" src="https://github.com/user-attachments/assets/01d9315d-e5ef-4dd5-8a75-585b1c0502d7" />
 
